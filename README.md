@@ -74,10 +74,3 @@
 برای گزارش اصلاح، فصل و نسخهٔ نرم‌افزار را مشخص کنید. اعتبارنامه یا دادهٔ خصوصی منتشر نکنید. گزارش امنیتی خصوصی: **mrezaian.dev@gmail.com**.
 
 </div>
-
-<!-- rezaian-dev:shared-conventions -->
-
-## Repository conventions
-
-Shared editor, structure, quality and commit guidelines are documented in [CONTRIBUTING.md](CONTRIBUTING.md). Domain-specific content, licenses and existing public link restrictions remain unchanged.
-<!-- /rezaian-dev:shared-conventions -->
